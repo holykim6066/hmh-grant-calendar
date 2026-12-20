@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>로봇·R&D 공고 캘린더</title>
+<meta name="claude:search" content="정부 지원사업 공고를 매일 모아 보여주는 페이지. 위쪽 월간 캘린더에 공고 마감일이 표시되고, 아래쪽 목록에서 사업명, 기관, 접수기간, 마감일과 남은 날짜를 한눈에 본다. 로봇, 경기·안산 지역, R&D 분류와 검색으로 좁혀 볼 수 있다. 지원사업 공고 달력, 마감 일정표.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 공공 게시판을 신문 일정표처럼 — 단정하고 빠르게 읽힘
+   IDEA: 역 시간표 — 날짜 숫자가 크게 걸리고 마감이 빨간 신호로 찍힘
+   PICTURE: 월간 캘린더 자체, 마감 칩이 날짜 칸에 쌓임
+   COLOUR and TYPE: 베이지 바탕, 검정, 신호 빨강 #e4002b, 회색 하나 / Archivo 숫자 + Noto Sans KR
+   LAYOUT: 굵은 상단 선, 위 캘린더, 아래 목록 표, 600px 이하에선 목록이 카드로 쌓임 */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#f5efe2;--ink:#1a1a1a;--mute:#5f5a50;--line:#dcd2bf;--soft:#ebe3d2;--red:#c8102e;--robot:#c8102e;--rnd:#1a1a1a;--reg:#1f5fbf}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1240px;margin:0 auto}
+header.band{border-top:10px solid var(--ink);padding-bottom:8px}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.05;margin:0 0 6px;font-weight:900;text-wrap:balance}
+.meta{color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:4px 16px}
+.meta b{color:var(--ink);font-weight:700}
+.warn{color:var(--red);font-size:14px;margin-top:6px}
+.calhead{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.calhead h2{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:32px;margin:0;line-height:1}
+.calhead .sp{flex:1}
+button{font:inherit;font-size:15px;min-height:44px;min-width:44px;padding:0 14px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:0}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:3px solid var(--ink);border-left:1px solid var(--line)}
+.dow{font-size:13px;color:var(--mute);padding:6px 8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dow.sun,.day.sun .n{color:var(--red)}
+.day{min-height:104px;padding:6px 6px 8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);cursor:pointer;background:var(--bg);text-align:left;display:flex;flex-direction:column;gap:3px}
+.day.out{background:var(--soft)}.day.out .n{opacity:.4}
+.day .n{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:20px;line-height:1}
+.day.today .n{background:var(--red);color:#fff;padding:2px 5px;align-self:flex-start}
+.day.sel{outline:3px solid var(--ink);outline-offset:-3px}
+.chip{font-size:12px;line-height:1.3;padding:1px 5px;border-left:3px solid var(--c,var(--rnd));background:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip.st{border-left-style:dotted;color:var(--mute)}
+.chip.done{opacity:.45;text-decoration:line-through}
+.more{font-size:12px;color:var(--mute)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.filters input{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);flex:1 1 200px;border-radius:0}
+.filters label{display:flex;align-items:center;gap:6px;font-size:15px;min-height:44px}
+.filters label input{flex:none;min-height:auto;width:20px;height:20px;accent-color:var(--red)}
+.selnote{font-size:14px;margin:-4px 0 10px;display:flex;gap:10px;align-items:center}
+.selnote button{min-height:32px;font-size:13px}
+h2.lt{font-size:22px;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:500;border-bottom:3px solid var(--ink);padding:8px}
+td{border-bottom:1px solid var(--line);padding:10px 8px;vertical-align:top}
+td.t a{color:var(--ink);font-weight:700;text-decoration:none}
+td.t a:hover{text-decoration:underline}
+td.d,td.dd{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+td.dd{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:18px}
+.urgent{color:var(--red)}
+tr.closed td{color:var(--mute)}tr.closed td.t a{color:var(--mute);font-weight:500}
+.tag{display:inline-block;font-size:12px;padding:0 6px;margin:0 4px 2px 0;border:1.5px solid var(--c);color:var(--c);white-space:nowrap}
+.new{font-size:11px;background:var(--red);color:#fff;padding:0 5px;margin-left:6px;vertical-align:2px}
+.empty{padding:28px 8px;color:var(--mute)}
+.org{font-size:14px}
+.period{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.day{min-height:64px;padding:4px}.day .n{font-size:16px}.chip{font-size:0;padding:0;height:6px;border-left-width:0;background:var(--c,var(--rnd))}.chip.st{display:none}.more{font-size:11px}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;color:var(--mute);font-size:13px;font-weight:400;font-family:"Noto Sans KR",sans-serif}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.day{transition:background .15s}.day:hover{background:var(--soft)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <h1>로봇·R&D 지원사업 공고</h1>
+  <div class="meta" id="meta">공고를 불러오는 중입니다.</div>
+  <div class="warn" id="warn" hidden></div>
+</header>
+
+<section class="band" aria-label="마감 캘린더">
+  <div class="calhead">
+    <h2 id="mlabel"></h2>
+    <span class="sp"></span>
+    <button id="prev" aria-label="이전 달">‹</button>
+    <button id="tmon">이번 달</button>
+    <button id="next" aria-label="다음 달">›</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="legend">
+    <span style="--c:var(--robot)"><i></i>로봇</span>
+    <span style="--c:var(--reg)"><i></i>경기·안산</span>
+    <span style="--c:var(--rnd)"><i></i>R&D</span>
+    <span>실선 칩 = 마감일, 점선 칩 = 접수 시작일. 날짜를 누르면 아래 목록이 그날 공고로 좁혀집니다.</span>
+  </div>
+</section>
+
+<section class="band" aria-label="공고 목록">
+  <h2 class="lt">공고 목록</h2>
+  <div class="filters">
+    <button data-c="" aria-pressed="true">전체</button>
+    <button data-c="로봇" aria-pressed="false">로봇</button>
+    <button data-c="경기·안산" aria-pressed="false">경기·안산</button>
+    <button data-c="R&D" aria-pressed="false">R&D</button>
+    <input id="q" type="search" placeholder="사업명·기관 검색" aria-label="사업명 또는 기관 검색">
+    <label><input type="checkbox" id="showClosed">마감된 공고 보기</label>
+  </div>
+  <div class="selnote" id="selnote" hidden></div>
+  <table class="stack">
+    <thead><tr><th>분류</th><th>사업명</th><th>기관</th><th>접수기간</th><th style="text-align:right">마감일</th><th style="text-align:right">남은 날</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="6" class="empty">불러오는 중입니다.</td></tr></tbody>
+  </table>
+</section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const now=new Date();const TODAY=ymd(now);
+const daysTo=s=>{const [y,m,d]=s.split('-').map(Number);return Math.round((new Date(y,m-1,d)-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5)};
+const color=c=>c.includes('로봇')?'var(--robot)':c.includes('경기·안산')?'var(--reg)':'var(--rnd)';
+const tagC={'로봇':'var(--robot)','경기·안산':'var(--reg)','R&D':'var(--rnd)'};
+let items=[],view=new Date(now.getFullYear(),now.getMonth(),1),cat='',sel=null;
+try{cat=localStorage.getItem('gc-cat')||''}catch(e){}
+
+const isClosed=i=>i.end&&i.end<TODAY;
+function visible(){
+  const q=$('#q').value.trim().toLowerCase();const sc=$('#showClosed').checked;
+  return items.filter(i=>(!cat||(i.cats||[]).includes(cat))&&(sc||!isClosed(i))&&(!q||(i.title+' '+i.org).toLowerCase().includes(q)));
+}
+function drawCal(){
+  const y=view.getFullYear(),m=view.getMonth();
+  $('#mlabel').textContent=`${y}. ${pad(m+1)}`;
+  const first=new Date(y,m,1),start=new Date(y,m,1-first.getDay());
+  const list=items.filter(i=>!cat||(i.cats||[]).includes(cat));
+  const byEnd={},byStart={};
+  for(const i of list){if(i.end)(byEnd[i.end]??=[]).push(i);if(i.start&&i.start!==i.end)(byStart[i.start]??=[]).push(i)}
+  let h=['일','월','화','수','목','금','토'].map((d,k)=>`<div class="dow${k?'':' sun'}">${d}</div>`).join('');
+  for(let k=0;k<42;k++){
+    const d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+k);const key=ymd(d);
+    if(k>=35&&d.getMonth()!==m)break;
+    const e=byEnd[key]||[],s=byStart[key]||[];
+    const chips=[...e.map(i=>`<span class="chip${isClosed(i)?' done':''}" style="--c:${color(i.cats||[])}" title="마감: ${esc(i.title)}">${esc(i.title)}</span>`),...s.map(i=>`<span class="chip st" style="--c:${color(i.cats||[])}" title="접수 시작: ${esc(i.title)}">시작 · ${esc(i.title)}</span>`)];
+    const shown=chips.slice(0,3).join('')+(chips.length>3?`<span class="more">+${chips.length-3}건</span>`:'');
+    h+=`<button class="day${d.getMonth()!==m?' out':''}${d.getDay()===0?' sun':''}${key===TODAY?' today':''}${key===sel?' sel':''}" data-d="${key}" aria-label="${key} 마감 ${e.length}건, 시작 ${s.length}건"><span class="n">${d.getDate()}</span>${shown}</button>`;
+  }
+  $('#grid').innerHTML=h;
+}
+function drawList(){
+  let v=visible();
+  if(sel)v=items.filter(i=>(!cat||(i.cats||[]).includes(cat))&&(i.end===sel||i.start===sel));
+  const note=$('#selnote');
+  if(sel){note.hidden=false;note.innerHTML=`<span>${esc(sel)} 접수 시작·마감 공고 ${v.length}건</span><button id="clr">날짜 선택 해제</button>`}else note.hidden=true;
+  v.sort((a,b)=>(isClosed(a)-isClosed(b))||((a.end||'9999').localeCompare(b.end||'9999')));
+  $('#rows').innerHTML=v.length?v.map(i=>{
+    const c=isClosed(i);const dd=i.end?daysTo(i.end):null;
+    const ddt=dd===null?'상시':c?'마감':dd===0?'오늘':`D-${dd}`;
+    const isNew=i.first_seen&&daysTo(i.first_seen)>=-2;
+    return `<tr class="${c?'closed':''}"><td>${(i.cats||[]).map(t=>`<span class="tag" style="--c:${tagC[t]||'var(--rnd)'}">${esc(t)}</span>`).join('')}</td>
+<td class="t"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>${isNew&&!c?'<span class="new">새 공고</span>':''}</td>
+<td class="org">${esc(i.org)}</td><td class="period">${esc(i.period||'')}</td>
+<td class="d">${esc(i.end||'-')}</td><td class="dd${dd!==null&&dd>=0&&dd<=7?' urgent':''}">${ddt}</td></tr>`}).join('')
+  :`<tr><td colspan="6" class="empty">조건에 맞는 공고가 없습니다.</td></tr>`;
+}
+function draw(){drawCal();drawList()}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.d){sel=sel===b.dataset.d?null:b.dataset.d;draw();if(sel)$('#rows').closest('section').scrollIntoView({behavior:'smooth'});return}
+  if(b.id==='clr'){sel=null;draw();return}
+  if(b.id==='prev'){view=new Date(view.getFullYear(),view.getMonth()-1,1);drawCal();return}
+  if(b.id==='next'){view=new Date(view.getFullYear(),view.getMonth()+1,1);drawCal();return}
+  if(b.id==='tmon'){view=new Date(now.getFullYear(),now.getMonth(),1);drawCal();return}
+  if('c' in b.dataset){cat=b.dataset.c;try{localStorage.setItem('gc-cat',cat)}catch(e){}
+    document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}
+});
+$('#q').addEventListener('input',drawList);
+$('#showClosed').addEventListener('change',drawList);
+document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===cat));
+
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  items=d.items||[];
+  const open=items.filter(i=>!isClosed(i)).length;
+  const soon=items.filter(i=>i.end&&!isClosed(i)&&daysTo(i.end)<=7).length;
+  $('#meta').innerHTML=`<span>마지막 갱신 <b>${esc(d.updated||'-')}</b></span><span>접수 중·예정 <b>${open}건</b></span><span>7일 안에 마감 <b>${soon}건</b></span><span>출처: 기업마당, IRIS, SMTECH, 한국로봇산업진흥원</span>`;
+  const bad=Object.entries(d.sources||{}).filter(([k,v])=>v===null).map(([k])=>k);
+  if(bad.length){$('#warn').hidden=false;$('#warn').textContent=`이번 갱신에서 ${bad.join(', ')} 조회에 실패했습니다. 해당 사이트 공고는 이전 데이터입니다.`}
+  draw();
+}).catch(()=>{$('#meta').textContent='공고 데이터를 불러오지 못했습니다.';$('#rows').innerHTML='<tr><td colspan="6" class="empty">데이터 파일을 읽지 못했습니다.</td></tr>';drawCal()});
+}
+</script>
+</body>
+</html>
