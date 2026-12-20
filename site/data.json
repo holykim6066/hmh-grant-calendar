@@ -1,49 +1,40 @@
 {
-"updated": "2026-12-11 10:40 (수동 조회)",
-"sources": {},
-"log": [],
+"updated": "2026-12-20 14:05",
+"sources": {
+"기업마당": 35,
+"IRIS": null,
+"SMTECH": 5,
+"한국로봇산업진흥원": 5
+},
+"log": [
+"IRIS 수집 실패: <urlopen error timed out>"
+],
 "items": [
 {
-"id": "기업마당:PBLN_000000000128338",
-"src": "기업마당",
-"title": "[경남] 2026년 5차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업 모집 공고",
-"org": "경남테크노파크 (경상남도)",
-"period": "2026-12-10 ~ 2026-12-28",
-"start": "2026-12-10",
-"end": "2026-12-28",
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128338",
-"field": "기술",
+"id": "IRIS:025217",
+"src": "IRIS",
+"title": "범부처 신속대응R&D KEIT 전담 지정 과제",
+"org": "과학기술정보통신부 > 한국산업기술기획평가원",
+"period": "2026-12-08 ~ 2026-12-16",
+"start": "2026-12-08",
+"end": "2026-12-16",
+"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025217&ancmPrg=ancmIng",
+"field": "",
 "cats": [
-"로봇"
+"R&D"
 ],
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-11"
 },
 {
-"id": "기업마당:PBLN_000000000128140",
+"id": "기업마당:PBLN_000000000122589",
 "src": "기업마당",
-"title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
-"org": "한국로봇산업진흥원 (산업통상부)",
-"period": "2026-12-15 ~ 2026-12-24",
-"start": "2026-12-15",
-"end": "2026-12-24",
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
-"field": "수출",
-"cats": [
-"로봇"
-],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
-},
-{
-"id": "기업마당:PBLN_000000000127373",
-"src": "기업마당",
-"title": "2026년 시설농업 AI로봇 실증기반 구축사업 기술지원(기술지도) 수혜기업 모집 공고",
-"org": "한국생산기술연구원 (산업통상부)",
-"period": "상시 접수",
-"start": null,
-"end": null,
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127373",
+"title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
+"org": "한국산업기술시험원 (산업통상부)",
+"period": "2026-05-28 ~ 2026-12-18",
+"start": "2026-05-28",
+"end": "2026-12-18",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
 "field": "기술",
 "cats": [
 "로봇"
@@ -68,6 +59,486 @@
 "last_seen": "2026-12-11"
 },
 {
+"id": "기업마당:PBLN_000000000128415",
+"src": "기업마당",
+"title": "독일 아헨대학 연계 글로벌 기술협력 및 공동 R&D 기획 지원 참여기업ㆍ연구기관 모집 공고 (4극3특 전북특별자치도지역자율R&D사업 오픈이노베이션 랩)",
+"org": "전북테크노파크 (과학기술정보통신부)",
+"period": "2026-12-15 ~ 2026-12-22",
+"start": "2026-12-15",
+"end": "2026-12-22",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128415",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128140",
+"src": "기업마당",
+"title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
+"org": "한국로봇산업진흥원 (산업통상부)",
+"period": "2026-12-15 ~ 2026-12-24",
+"start": "2026-12-15",
+"end": "2026-12-24",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
+"field": "수출",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "한국로봇산업진흥원:IBUS_000000000001275",
+"src": "한국로봇산업진흥원",
+"title": "2026년도 「베트남 글로벌 로봇센터(GRC) 구축사업 1차」 지원과제 모집 공고",
+"org": "한국로봇산업진흥원",
+"period": "2026-12-15 ~ 2026-12-24",
+"start": "2026-12-15",
+"end": "2026-12-24",
+"url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001275",
+"field": "",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128403",
+"src": "기업마당",
+"title": "[경기] 포천시 2026년 하반기 2차 식품제조가공업소 HACCP 인증 수수료 지원사업 모집 공고",
+"org": "기초자치단체 (경기도)",
+"period": "2026-12-11 ~ 2026-12-24",
+"start": "2026-12-11",
+"end": "2026-12-24",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128403",
+"field": "기술",
+"cats": [
+"경기·안산"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128311",
+"src": "기업마당",
+"title": "[인천] 2027년 인천시ㆍ한국생산기술연구원 반도체 R&D 협력지원사업 모집 공고",
+"org": "한국생산기술연구원 (인천광역시)",
+"period": "2026-12-08 ~ 2026-12-24",
+"start": "2026-12-08",
+"end": "2026-12-24",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128311",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128338",
+"src": "기업마당",
+"title": "[경남] 2026년 5차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업 모집 공고",
+"org": "경남테크노파크 (경상남도)",
+"period": "2026-12-10 ~ 2026-12-28",
+"start": "2026-12-10",
+"end": "2026-12-28",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128338",
+"field": "기술",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "SMTECH:S02888",
+"src": "SMTECH",
+"title": "2027년 신성장 분야 혁신기업 육성 \"바이오소재 생산기술\" 참여기업 모집공고",
+"org": "중소기업기술정보진흥원 (K-제약바이오 프론티어(바이오소재 생산기술))",
+"period": "2026. 12. 07 ~ 2026. 12. 30",
+"start": "2026-12-07",
+"end": "2026-12-30",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=NeuGP5wrbl1OyuoK7g58f7Ts5bUAERXzvalo1wDi3ec1MR7MjJw6ka141RSkH1Qx.smwas3_servlet_engine3?buclYy=&ancmId=S02888&buclCd=S9J04&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "SMTECH:S02885",
+"src": "SMTECH",
+"title": "2027년 신성장 분야 혁신기업 육성 \"신안보 분야\" 참여기업 모집공고",
+"org": "중소기업기술정보진흥원 (신안보 분야)",
+"period": "2026. 12. 07 ~ 2026. 12. 30",
+"start": "2026-12-07",
+"end": "2026-12-30",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=NeuGP5wrbl1OyuoK7g58f7Ts5bUAERXzvalo1wDi3ec1MR7MjJw6ka141RSkH1Qx.smwas3_servlet_engine3?buclYy=&ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "SMTECH:S02887",
+"src": "SMTECH",
+"title": "2027년 신성장 분야 혁신기업 육성 \"신약개발\" 참여기업 모집공고",
+"org": "중소기업기술정보진흥원 (K-제약바이오 프론티어(신약개발))",
+"period": "2026. 12. 07 ~ 2026. 12. 30",
+"start": "2026-12-07",
+"end": "2026-12-30",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=NeuGP5wrbl1OyuoK7g58f7Ts5bUAERXzvalo1wDi3ec1MR7MjJw6ka141RSkH1Qx.smwas3_servlet_engine3?buclYy=&ancmId=S02887&buclCd=S9J02&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "SMTECH:S02886",
+"src": "SMTECH",
+"title": "2027년 신성장 분야 혁신기업 육성 \"제약바이오-디지털헬스 의료기기\" 참여기업 모집공고",
+"org": "중소기업기술정보진흥원 (K-제약바이오 프론티어(디지털헬스 의료기기))",
+"period": "2026. 12. 07 ~ 2026. 12. 30",
+"start": "2026-12-07",
+"end": "2026-12-30",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=NeuGP5wrbl1OyuoK7g58f7Ts5bUAERXzvalo1wDi3ec1MR7MjJw6ka141RSkH1Qx.smwas3_servlet_engine3?buclYy=&ancmId=S02886&buclCd=S9J03&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "SMTECH:S02847",
+"src": "SMTECH",
+"title": "2026년 중소기업 연구인력지원사업(파견) 12월 공고",
+"org": "중소기업기술정보진흥원 (공공연연구인력파견지원(참여기업접수용))",
+"period": "2026. 12. 01 ~ 2026. 12. 31",
+"start": "2026-12-01",
+"end": "2026-12-31",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=NeuGP5wrbl1OyuoK7g58f7Ts5bUAERXzvalo1wDi3ec1MR7MjJw6ka141RSkH1Qx.smwas3_servlet_engine3?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=12&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "한국로봇산업진흥원:IBUS_000000000001272",
+"src": "한국로봇산업진흥원",
+"title": "2026년 한국로봇산업진흥원 연구장비 임대 운영 기업 모집 공고",
+"org": "한국로봇산업진흥원",
+"period": "2026-11-02 ~ 2026-12-31",
+"start": "2026-11-02",
+"end": "2026-12-31",
+"url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001272",
+"field": "",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "한국로봇산업진흥원:IBUS_000000000001264",
+"src": "한국로봇산업진흥원",
+"title": "2026년 한국로봇산업진흥원 연구장비 임대 운영 기업 모집 공고",
+"org": "한국로봇산업진흥원",
+"period": "2026-09-01 ~ 2026-12-31",
+"start": "2026-09-01",
+"end": "2026-12-31",
+"url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001264",
+"field": "",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000123753",
+"src": "기업마당",
+"title": "[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고",
+"org": "경기테크노파크 (경기도)",
+"period": "2026-06-29 ~ 2026-12-31",
+"start": "2026-06-29",
+"end": "2026-12-31",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753",
+"field": "창업",
+"cats": [
+"경기·안산"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128438",
+"src": "기업마당",
+"title": "[인천] 2026년 피지컬 AI 모사ㆍ가상환경 실증 지원사업 참여기업 모집 공고",
+"org": "인천테크노파크 (인천광역시)",
+"period": "2026-12-16 ~ 2026-12-31",
+"start": "2026-12-16",
+"end": "2026-12-31",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128438",
+"field": "기술",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128414",
+"src": "기업마당",
+"title": "대ㆍ중견기업 오픈이노베이션 기술협업이음 프로그램 포스코 연계 비즈니스 밋업 참가기업ㆍ연구기관 모집 공고(4극3특 전북특별자치도지역자율R&D사업 오픈이노베이션 랩)",
+"org": "전북테크노파크 (과학기술정보통신부)",
+"period": "2026-12-15 ~ 2027-01-04",
+"start": "2026-12-15",
+"end": "2027-01-04",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128414",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128292",
+"src": "기업마당",
+"title": "2027년 1차 농업과학기술 연구개발사업 신규과제 공고",
+"org": "직접수행 (농촌진흥청)",
+"period": "2026-12-07 ~ 2027-01-05",
+"start": "2026-12-07",
+"end": "2027-01-05",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128292",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128296",
+"src": "기업마당",
+"title": "2027년 AX실증밸리조성(R&D) 사업 신규지원 대상과제 공고",
+"org": "인공지능산업융합사업단 (과학기술정보통신부)",
+"period": "2026-12-17 ~ 2027-01-06",
+"start": "2026-12-17",
+"end": "2027-01-06",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128296",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128383",
+"src": "기업마당",
+"title": "2027년 한국식품산업클러스터진흥원 공동기술개발(기술사업화지원) 사업 공고",
+"org": "한국식품산업클러스터진흥원 (농림축산식품부)",
+"period": "2026-12-14 ~ 2027-01-08",
+"start": "2026-12-14",
+"end": "2027-01-08",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128383",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128385",
+"src": "기업마당",
+"title": "2027년 한국식품산업클러스터진흥원 공동기술개발사업(지역특화 상품개발) 모집 공고",
+"org": "한국식품산업클러스터진흥원 (농림축산식품부)",
+"period": "2026-12-14 ~ 2027-01-08",
+"start": "2026-12-14",
+"end": "2027-01-08",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128385",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128358",
+"src": "기업마당",
+"title": "2027년 로봇활용 제조혁신 지원사업 공고",
+"org": "한국로봇산업진흥원 (중소벤처기업부)",
+"period": "2026-12-11 ~ 2027-01-21",
+"start": "2026-12-11",
+"end": "2027-01-21",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128358",
+"field": "기술",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "한국로봇산업진흥원:IBUS_000000000001277",
+"src": "한국로봇산업진흥원",
+"title": "2027년도 로봇활용 제조혁신 지원사업 공고",
+"org": "한국로봇산업진흥원",
+"period": "2026-12-11 ~ 2027-01-21",
+"start": "2026-12-11",
+"end": "2027-01-21",
+"url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001277",
+"field": "",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128458",
+"src": "기업마당",
+"title": "2026년 6차 무기체계 부품국산화개발 지원사업 연구개발기관 모집 공고",
+"org": "국방기술진흥연구소 (방위사업청)",
+"period": "2026-12-16 ~ 2027-02-02",
+"start": "2026-12-16",
+"end": "2027-02-02",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128458",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128143",
+"src": "기업마당",
+"title": "2026년 한-스페인 에너지국제공동연구사업 신규지원대상 연구개발과제 공고",
+"org": "한국에너지기술평가원 (기후에너지환경부)",
+"period": "2026-12-03 ~ 2027-02-02",
+"start": "2026-12-03",
+"end": "2027-02-02",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128143",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "한국로봇산업진흥원:IBUS_000000000001278",
+"src": "한국로봇산업진흥원",
+"title": "「2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 사업」 지원대상 기업 모집 공고",
+"org": "한국로봇산업진흥원",
+"period": "2026-12-16 ~ 2027-02-26",
+"start": "2026-12-16",
+"end": "2027-02-26",
+"url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001278",
+"field": "",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000124940",
+"src": "기업마당",
+"title": "2026년 대경권(대구) 지역혁신클러스터육성(비R&D) 기업지원 수혜기업 상시 모집 공고",
+"org": "대구테크노파크 (산업통상부)",
+"period": "모집 마감시",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124940",
+"field": "경영",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000120423",
+"src": "기업마당",
+"title": "2026년 로봇 재제조산업 기업지원사업(기술 자문) 공고",
+"org": "한국로봇사용자협회 (산업통상부)",
+"period": "상시 접수",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120423",
+"field": "기술",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000126552",
+"src": "기업마당",
+"title": "2026년 산업혁신기반구축사업 제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업 기업지원 프로그램(애로기술 지원) 수혜기업 상시모집 공고",
+"org": "한국로봇융합연구원 (산업통상부)",
+"period": "상시 접수",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126552",
+"field": "기술",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000127373",
+"src": "기업마당",
+"title": "2026년 시설농업 AI로봇 실증기반 구축사업 기술지원(기술지도) 수혜기업 모집 공고",
+"org": "한국생산기술연구원 (산업통상부)",
+"period": "상시 접수",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127373",
+"field": "기술",
+"cats": [
+"로봇"
+],
+"first_seen": "2026-12-11",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000127116",
+"src": "기업마당",
+"title": "2026년 일본 다자간 국제공동기술개발사업 (Eureka Globalstars Call with Japan) 공고",
+"org": "한국산업기술진흥원 (산업통상부)",
+"period": "세부사업별 상이",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127116",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
 "id": "기업마당:PBLN_000000000124081",
 "src": "기업마당",
 "title": "2026년 중고로봇 재제조 로봇리퍼브센터 기반구축 기업지원사업(기술지도) 모집 공고",
@@ -81,23 +552,55 @@
 "로봇"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-20"
 },
 {
-"id": "기업마당:PBLN_000000000122589",
+"id": "기업마당:PBLN_000000000116943",
 "src": "기업마당",
-"title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
-"org": "한국산업기술시험원 (산업통상부)",
-"period": "2026-05-28 ~ 2026-12-18",
-"start": "2026-05-28",
-"end": "2026-12-18",
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
+"title": "2026년 중소기업 기술개발 지원사업 통합 공고",
+"org": "중소기업기술정보진흥원 (중소벤처기업부)",
+"period": "추후 공지",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116943",
 "field": "기술",
 "cats": [
-"로봇"
+"R&D"
 ],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000124232",
+"src": "기업마당",
+"title": "2026년 투ㆍ융자 연계 기술개발사업 지원계획 수정 공고(스케일업 팁스ㆍ글로벌 팁스ㆍ딥테크 챌린지 프로젝트)",
+"org": "중소기업기술정보진흥원 (중소벤처기업부)",
+"period": "세부사업별 상이",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124232",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000128371",
+"src": "기업마당",
+"title": "2027년 해양수산연구개발사업 신규과제 통합 공고",
+"org": "해양수산과학기술진흥원 (해양수산부)",
+"period": "세부사업별 상이",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128371",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
 },
 {
 "id": "기업마당:PBLN_000000000121784",
@@ -114,44 +617,45 @@
 "경기·안산"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-20"
 },
 {
-"id": "기업마당:PBLN_000000000120423",
+"id": "기업마당:PBLN_000000000119693",
 "src": "기업마당",
-"title": "2026년 로봇 재제조산업 기업지원사업(기술 자문) 공고",
-"org": "한국로봇사용자협회 (산업통상부)",
-"period": "상시 접수",
+"title": "[경기] 2026년 중소기업 R&D 기획ㆍ컨설팅 사업 모집 공고",
+"org": "경기산학융합원 (경기도)",
+"period": "예산 소진시까지",
 "start": null,
 "end": null,
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120423",
-"field": "기술",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119693",
+"field": "경영",
 "cats": [
-"로봇"
+"R&D"
 ],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
 },
 {
-"id": "기업마당:PBLN_000000000126552",
+"id": "기업마당:PBLN_000000000123863",
 "src": "기업마당",
-"title": "2026년 산업혁신기반구축사업 제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업 기업지원 프로그램(애로기술 지원) 수혜기업 상시모집 공고",
-"org": "한국로봇융합연구원 (산업통상부)",
-"period": "상시 접수",
+"title": "[경기] 디스플레이 기술개발 지원사업 기술실증 및 성능평가 지원사업 공고",
+"org": "차세대융합기술연구원 (경기도)",
+"period": "예산 소진시까지",
 "start": null,
 "end": null,
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126552",
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123863",
 "field": "기술",
 "cats": [
-"로봇"
+"R&D",
+"경기·안산"
 ],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
 },
 {
 "id": "기업마당:PBLN_000000000127227",
 "src": "기업마당",
-"title": "[경기] 성남시 2026년 피지컬 AI 자율실험 기반구축 지원사업 수혜기업 모집 통합 공고",
+"title": "[경기] 성남시 2026년 피지컬 AI 자율실험 기반구축 지원사업 수혜기업 모집 통합 공고(산업혁신기반구축사업 혼합현실(Mixed Reality 기반 피지컬AI 자율실험 기반구축)",
 "org": "한국건설생활환경시험연구원 (산업통상부)",
 "period": "예산 소진시까지",
 "start": null,
@@ -163,23 +667,7 @@
 "경기·안산"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
-},
-{
-"id": "기업마당:PBLN_000000000128296",
-"src": "기업마당",
-"title": "2027년 AX실증밸리조성(R&D) 사업 신규지원 대상과제 공고",
-"org": "인공지능산업융합사업단 (과학기술정보통신부)",
-"period": "2026-12-17 ~ 2027-01-06",
-"start": "2026-12-17",
-"end": "2027-01-06",
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128296",
-"field": "기술",
-"cats": [
-"R&D"
-],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-20"
 },
 {
 "id": "기업마당:PBLN_000000000127870",
@@ -195,71 +683,103 @@
 "경기·안산"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"last_seen": "2026-12-20"
 },
 {
-"id": "기업마당:PBLN_000000000123753",
+"id": "기업마당:PBLN_000000000128093",
 "src": "기업마당",
-"title": "[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고",
-"org": "경기테크노파크 (경기도)",
-"period": "2026-06-29 ~ 2026-12-31",
-"start": "2026-06-29",
-"end": "2026-12-31",
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753",
-"field": "창업",
+"title": "[경기] 양주시 2026년 중소기업 개발생산판로 맞춤형 지원사업 참가기업 추가 모집 공고",
+"org": "경기도경제과학진흥원 (경기도)",
+"period": "예산 소진시까지",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128093",
+"field": "기술",
 "cats": [
 "경기·안산"
 ],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
 },
 {
-"id": "기업마당:PBLN_000000000128311",
+"id": "기업마당:PBLN_000000000123666",
 "src": "기업마당",
-"title": "[인천] 2027년 인천시ㆍ한국생산기술연구원 반도체 R&D 협력지원사업 모집 공고",
-"org": "한국생산기술연구원 (인천광역시)",
-"period": "2026-12-08 ~ 2026-12-24",
-"start": "2026-12-08",
-"end": "2026-12-24",
-"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128311",
+"title": "[경북] 2026년 3차 광역이음프로젝트 공동 R&Dㆍ일터 개선ㆍ재직자 훈련 참여기업 모집 통합 공고",
+"org": "경북지역인적자원개발위원회 (경상북도)",
+"period": "모집 완료시까지",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123666",
 "field": "기술",
 "cats": [
 "R&D"
 ],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
 },
 {
-"id": "SMTECH:S02885",
-"src": "SMTECH",
-"title": "2027년 신성장 분야 혁신기업 육성 \"신안보 분야\" 참여기업 모집공고",
-"org": "중소기업기술정보진흥원 (신안보 분야)",
-"period": "2026. 12. 07 ~ 2026. 12. 30",
-"start": "2026-12-07",
-"end": "2026-12-30",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
-"field": "",
+"id": "기업마당:PBLN_000000000123669",
+"src": "기업마당",
+"title": "[대구] 2026년 R&D 과제 발굴 및 기획 지원 공고",
+"org": "대구테크노파크 (대구광역시)",
+"period": "상시 접수",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123669",
+"field": "기술",
 "cats": [
 "R&D"
 ],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
 },
 {
-"id": "IRIS:025217",
-"src": "IRIS",
-"title": "범부처 신속대응R&D KEIT 전담 지정 과제",
-"org": "과학기술정보통신부 > 한국산업기술기획평가원",
-"period": "2026-12-08 ~ 2026-12-16",
-"start": "2026-12-08",
-"end": "2026-12-16",
-"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025217&ancmPrg=ancmIng",
-"field": "",
+"id": "기업마당:PBLN_000000000125621",
+"src": "기업마당",
+"title": "[대구] 2026년 기업 성장단계별 맞춤형 기술 지원사업 (Track-1) 과제 기업 모집 공고(대구형 R&D 전주기 지원체계 구축)",
+"org": "경북대학교 지산학연협력기술연구소 (대구광역시)",
+"period": "예산 소진시까지",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125621",
+"field": "기술",
 "cats": [
 "R&D"
 ],
-"first_seen": "2026-12-11",
-"last_seen": "2026-12-11"
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000125831",
+"src": "기업마당",
+"title": "[대구] 2026년 스타기업 육성사업 R&D 과제 발굴 및 기획 지원 공고",
+"org": "대구지역산업진흥원 (대구광역시)",
+"period": "상시 접수",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125831",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
+},
+{
+"id": "기업마당:PBLN_000000000124631",
+"src": "기업마당",
+"title": "[충남] 천안시ㆍ아산시 2026년  디스플레이 특화단지 R&D 컨설팅 지원 수혜기업 상시 모집 공고",
+"org": "충남테크노파크 (충청남도)",
+"period": "예산 소진시까지",
+"start": null,
+"end": null,
+"url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124631",
+"field": "기술",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20"
 }
 ]
 }
