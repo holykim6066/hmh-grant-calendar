@@ -1,13 +1,14 @@
 {
-"updated": "2026-12-31 16:52",
+"updated": "2027-01-01 17:10",
 "sources": {
-"기업마당": 45,
-"IRIS": null,
-"SMTECH": 8,
+"기업마당": 43,
+"IRIS": 20,
+"SMTECH": 7,
 "한국로봇산업진흥원": 2
 },
 "log": [
-"IRIS 수집 실패: <urlopen error timed out>"
+"IRIS 상세 실패 025797: <urlopen error timed out>",
+"IRIS 상세 실패 025977: <urlopen error timed out>"
 ],
 "items": [
 {
@@ -328,7 +329,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128292",
@@ -344,7 +345,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025097",
@@ -376,7 +377,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128296",
@@ -392,7 +393,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025157",
@@ -424,7 +425,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128479",
@@ -441,7 +442,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128470",
@@ -457,7 +458,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128383",
@@ -521,7 +522,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-29",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128516",
@@ -569,7 +570,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-29",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128531",
@@ -585,7 +586,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:023737",
@@ -665,7 +666,7 @@
 "로봇"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "한국로봇산업진흥원:IBUS_000000000001277",
@@ -681,7 +682,7 @@
 "로봇"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025517",
@@ -755,13 +756,13 @@
 "period": "2027. 01. 11 ~ 2027. 01. 22",
 "start": "2027-01-11",
 "end": "2027-01-22",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=XCdp1CNJAipBpy6Y1yyQkamrNUXDmZBsBmv7wE6b6AYMDTFsjER17gSnYdWkg2WS.smwas3_servlet_engine2?buclYy=&ancmId=S02893&buclCd=S8045&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=VkiZSUBLToBGigA3VFhTRLgCirGqhS4jA9Eq9ILE9m9LLs9ljS6rm3GBDABnV0TY.smwas3_servlet_engine2?buclYy=&ancmId=S02893&buclCd=S8045&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
 "field": "",
 "cats": [
 "R&D"
 ],
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "SMTECH:S02889",
@@ -771,13 +772,13 @@
 "period": "2027. 01. 11 ~ 2027. 01. 22",
 "start": "2027-01-11",
 "end": "2027-01-22",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=XCdp1CNJAipBpy6Y1yyQkamrNUXDmZBsBmv7wE6b6AYMDTFsjER17gSnYdWkg2WS.smwas3_servlet_engine2?buclYy=&ancmId=S02889&buclCd=S8041&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=VkiZSUBLToBGigA3VFhTRLgCirGqhS4jA9Eq9ILE9m9LLs9ljS6rm3GBDABnV0TY.smwas3_servlet_engine2?buclYy=&ancmId=S02889&buclCd=S8041&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
 "field": "",
 "cats": [
 "R&D"
 ],
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "SMTECH:S02891",
@@ -787,13 +788,13 @@
 "period": "2027. 01. 11 ~ 2027. 01. 22",
 "start": "2027-01-11",
 "end": "2027-01-22",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=XCdp1CNJAipBpy6Y1yyQkamrNUXDmZBsBmv7wE6b6AYMDTFsjER17gSnYdWkg2WS.smwas3_servlet_engine2?buclYy=&ancmId=S02891&buclCd=S8042&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=VkiZSUBLToBGigA3VFhTRLgCirGqhS4jA9Eq9ILE9m9LLs9ljS6rm3GBDABnV0TY.smwas3_servlet_engine2?buclYy=&ancmId=S02891&buclCd=S8042&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
 "field": "",
 "cats": [
 "R&D"
 ],
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "SMTECH:S02890",
@@ -803,13 +804,13 @@
 "period": "2027. 01. 11 ~ 2027. 01. 22",
 "start": "2027-01-11",
 "end": "2027-01-22",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=XCdp1CNJAipBpy6Y1yyQkamrNUXDmZBsBmv7wE6b6AYMDTFsjER17gSnYdWkg2WS.smwas3_servlet_engine2?buclYy=&ancmId=S02890&buclCd=S8043&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=VkiZSUBLToBGigA3VFhTRLgCirGqhS4jA9Eq9ILE9m9LLs9ljS6rm3GBDABnV0TY.smwas3_servlet_engine2?buclYy=&ancmId=S02890&buclCd=S8043&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
 "field": "",
 "cats": [
 "R&D"
 ],
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "SMTECH:S02894",
@@ -819,13 +820,13 @@
 "period": "2027. 01. 11 ~ 2027. 01. 22",
 "start": "2027-01-11",
 "end": "2027-01-22",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=XCdp1CNJAipBpy6Y1yyQkamrNUXDmZBsBmv7wE6b6AYMDTFsjER17gSnYdWkg2WS.smwas3_servlet_engine2?buclYy=&ancmId=S02894&buclCd=S8046&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=VkiZSUBLToBGigA3VFhTRLgCirGqhS4jA9Eq9ILE9m9LLs9ljS6rm3GBDABnV0TY.smwas3_servlet_engine2?buclYy=&ancmId=S02894&buclCd=S8046&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
 "field": "",
 "cats": [
 "R&D"
 ],
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "SMTECH:S02895",
@@ -835,13 +836,13 @@
 "period": "2027. 01. 11 ~ 2027. 01. 22",
 "start": "2027-01-11",
 "end": "2027-01-22",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=XCdp1CNJAipBpy6Y1yyQkamrNUXDmZBsBmv7wE6b6AYMDTFsjER17gSnYdWkg2WS.smwas3_servlet_engine2?buclYy=&ancmId=S02895&buclCd=S8047&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=VkiZSUBLToBGigA3VFhTRLgCirGqhS4jA9Eq9ILE9m9LLs9ljS6rm3GBDABnV0TY.smwas3_servlet_engine2?buclYy=&ancmId=S02895&buclCd=S8047&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
 "field": "",
 "cats": [
 "R&D"
 ],
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "SMTECH:S02892",
@@ -851,13 +852,13 @@
 "period": "2027. 01. 11 ~ 2027. 01. 22",
 "start": "2027-01-11",
 "end": "2027-01-22",
-"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=XCdp1CNJAipBpy6Y1yyQkamrNUXDmZBsBmv7wE6b6AYMDTFsjER17gSnYdWkg2WS.smwas3_servlet_engine2?buclYy=&ancmId=S02892&buclCd=S8044&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+"url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=VkiZSUBLToBGigA3VFhTRLgCirGqhS4jA9Eq9ILE9m9LLs9ljS6rm3GBDABnV0TY.smwas3_servlet_engine2?buclYy=&ancmId=S02892&buclCd=S8044&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
 "field": "",
 "cats": [
 "R&D"
 ],
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025778",
@@ -921,7 +922,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128589",
@@ -937,7 +938,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025617",
@@ -985,7 +986,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025683",
@@ -1001,7 +1002,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025857",
@@ -1017,7 +1018,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025757",
@@ -1033,23 +1034,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-30"
-},
-{
-"id": "IRIS:025797",
-"src": "IRIS",
-"title": "2027년도 치매의료기술연구개발사업 1차 신규과제 공모",
-"org": "과학기술정보통신부 > 한국연구재단",
-"period": "2026-12-24 ~ 2027-01-26",
-"start": "2026-12-24",
-"end": "2027-01-26",
-"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025797&ancmPrg=ancmIng",
-"field": "",
-"cats": [
-"R&D"
-],
-"first_seen": "2026-12-25",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025677",
@@ -1097,7 +1082,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128594",
@@ -1114,7 +1099,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025997",
@@ -1130,7 +1115,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128636",
@@ -1146,7 +1131,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025680",
@@ -1194,7 +1179,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025817",
@@ -1226,7 +1211,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128588",
@@ -1242,7 +1227,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025937",
@@ -1293,6 +1278,22 @@
 "last_seen": "2026-12-30"
 },
 {
+"id": "IRIS:026037",
+"src": "IRIS",
+"title": "2027년도 관세국경안전 현안대응 사업단 공모",
+"org": "과학기술정보통신부 > 한국연구재단",
+"period": "2027-01-18 ~ 2027-02-01",
+"start": "2027-01-18",
+"end": "2027-02-01",
+"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=026037&ancmPrg=ancmPre",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01"
+},
+{
 "id": "IRIS:025957",
 "src": "IRIS",
 "title": "2027년도 신규 블루카본(갯벌, 해조류, 조하대퇴적물 등) 산정 고도화 및 활용 기술 개발 연구 사업 신규과제 선정계획 공고",
@@ -1307,6 +1308,22 @@
 ],
 "first_seen": "2026-12-29",
 "last_seen": "2026-12-30"
+},
+{
+"id": "IRIS:025920",
+"src": "IRIS",
+"title": "2027년도 신규프로젝트 탐색연구 사업 신규과제 1차 공고",
+"org": "우주항공청 > 우주항공청",
+"period": "2027-01-18 ~ 2027-02-01",
+"start": "2027-01-18",
+"end": "2027-02-01",
+"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025920&ancmPrg=ancmPre",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025918",
@@ -1354,7 +1371,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128143",
@@ -1370,7 +1387,23 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
+},
+{
+"id": "IRIS:026117",
+"src": "IRIS",
+"title": "2027년 에이전틱 AI 기반 차세대 항만운영 기술개발 신규과제 선정계획 공고",
+"org": "해양수산부 > 해양수산과학기술진흥원",
+"period": "2027-01-18 ~ 2027-02-02",
+"start": "2027-01-18",
+"end": "2027-02-02",
+"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=026117&ancmPrg=ancmPre",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128639",
@@ -1386,7 +1419,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:024937",
@@ -1405,6 +1438,22 @@
 "last_seen": "2026-12-22"
 },
 {
+"id": "IRIS:026097",
+"src": "IRIS",
+"title": "2027년도  해양 전략광물 정밀 자원량 평가 및 환경관리 기술 개발 사업 신규과제 선정계획 공고",
+"org": "해양수산부 > 해양수산과학기술진흥원",
+"period": "2027-01-12 ~ 2027-02-02",
+"start": "2027-01-12",
+"end": "2027-02-02",
+"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=026097&ancmPrg=ancmPre",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01"
+},
+{
 "id": "기업마당:PBLN_000000000128595",
 "src": "기업마당",
 "title": "2027년 북극항로 운항선 추진ㆍ발전시스템의 안전ㆍ환경 기술개발 및 실증사업 신규과제 선정계획 공고",
@@ -1418,7 +1467,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025980",
@@ -1450,7 +1499,23 @@
 "R&D"
 ],
 "first_seen": "2026-12-29",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
+},
+{
+"id": "IRIS:025881",
+"src": "IRIS",
+"title": "2027년도 북극항로 운항선 추진발전시스템의 안전환경 기술개발 및 실증사업 신규과제 선정계획 공고",
+"org": "해양수산부 > 해양수산과학기술진흥원",
+"period": "2026-12-28 ~ 2027-02-05",
+"start": "2026-12-28",
+"end": "2027-02-05",
+"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025881&ancmPrg=ancmIng",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-28",
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:026017",
@@ -1466,7 +1531,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025999",
@@ -1482,7 +1547,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-29",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025777",
@@ -1530,7 +1595,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128466",
@@ -1546,7 +1611,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025417",
@@ -1562,7 +1627,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
 },
 {
 "id": "한국로봇산업진흥원:IBUS_000000000001278",
@@ -1578,7 +1643,7 @@
 "로봇"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128596",
@@ -1594,7 +1659,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025537",
@@ -1722,7 +1787,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000120423",
@@ -1738,7 +1803,7 @@
 "로봇"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000126552",
@@ -1754,7 +1819,7 @@
 "로봇"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000127373",
@@ -1770,7 +1835,7 @@
 "로봇"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000127116",
@@ -1802,7 +1867,7 @@
 "로봇"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000116943",
@@ -1850,7 +1915,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128517",
@@ -1899,7 +1964,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025798",
@@ -1966,22 +2031,6 @@
 "last_seen": "2026-12-29"
 },
 {
-"id": "IRIS:025881",
-"src": "IRIS",
-"title": "2027년도 북극항로 운항선 추진발전시스템의 안전환경 기술개발 및 실증사업 신규과제 선정계획 공고",
-"org": "해양수산부 > 해양수산과학기술진흥원",
-"period": "",
-"start": null,
-"end": null,
-"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025881&ancmPrg=ancmIng",
-"field": "",
-"cats": [
-"R&D"
-],
-"first_seen": "2026-12-28",
-"last_seen": "2026-12-30"
-},
-{
 "id": "IRIS:025977",
 "src": "IRIS",
 "title": "2027년도 수산물 스마트가공 고도화를 위한 Physical AI 적용 기술개발 사업 신규과제 선정계획 공고",
@@ -1995,7 +2044,23 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-30"
+"last_seen": "2027-01-01"
+},
+{
+"id": "IRIS:025797",
+"src": "IRIS",
+"title": "2027년도 치매의료기술연구개발사업 1차 신규과제 공모",
+"org": "과학기술정보통신부 > 한국연구재단",
+"period": "",
+"start": null,
+"end": null,
+"url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025797&ancmPrg=ancmIng",
+"field": "",
+"cats": [
+"R&D"
+],
+"first_seen": "2026-12-25",
+"last_seen": "2027-01-01"
 },
 {
 "id": "IRIS:025979",
@@ -2028,7 +2093,7 @@
 "경기·안산"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000119693",
@@ -2044,7 +2109,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000123863",
@@ -2078,7 +2143,7 @@
 "경기·안산"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000127870",
@@ -2094,7 +2159,7 @@
 "경기·안산"
 ],
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128093",
@@ -2110,7 +2175,7 @@
 "경기·안산"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000123666",
@@ -2126,7 +2191,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128561",
@@ -2142,7 +2207,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000123669",
@@ -2158,7 +2223,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000125621",
@@ -2174,7 +2239,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000125831",
@@ -2190,7 +2255,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000128613",
@@ -2207,7 +2272,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-30",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 },
 {
 "id": "기업마당:PBLN_000000000124631",
@@ -2223,7 +2288,7 @@
 "R&D"
 ],
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31"
+"last_seen": "2027-01-01"
 }
 ]
 }
